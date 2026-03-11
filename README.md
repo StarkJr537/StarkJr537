@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mitali 👋
 
-<!--
-**StarkJr537/StarkJr537** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Computer Science & Engineering, NIT Patna (2025-2029) 
+🌱 Currently learning **AI/ML** (NumPy ✅, Pandas ➡️, Regression & Classification ahead)  
+💻 Exploring **Frontend Development** (HTML, CSS animations)  
+⚡ Interested in **Competitive Programming** & **Machine Learning projects**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- **Programming:** C, C++ (STL), Java (I/O, socket programming), Python  
+- **AI/ML:** NumPy, Pandas, Scikit-learn (in progress)  
+- **Frontend:** HTML, CSS (Flexbox, Grid, animations)  
+- **Other:** Debugging, problem-solving, creative campaign design
+
+---
+
+## 📂 Featured Projects
+- 🧮 **NumPy Playground** – Mini scripts experimenting with arrays, matrix operations, and performance tricks  
+- 🎨 **CSS Animations Showcase** – A collection of creative animations and frontend experiments  
+- 📊 **Pandas Practice (Coming Soon)** – Data cleaning and analysis notebooks as I progress in learning
+
+---
+
+## 🌟 Goals
+- Build reproducible ML pipelines and creative web projects  
+- Contribute to open-source AI/ML learning resources
+- Sharpen problem-solving through CP challenges
+
